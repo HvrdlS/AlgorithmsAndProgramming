@@ -28,3 +28,7 @@ if students is not None:
     print(f"dictionary: {students}, average score: {average}")
 else:
     print("CSV file is wrong/doesn`t exist")
+
+assert students == {"Shevchenko": 92, "Koval": 74, "Bondar": 92, "Tkach": 58}
+assert average == 79
+assert students == {}

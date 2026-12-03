@@ -51,3 +51,7 @@ if write(json_file, data_csv):
     print(f"Is data the same: {check(json_file, data_csv)}")
 else: 
     print("Couldn`t record the JSON")
+
+assert data_csv == {"Shevchenko": 92, "Koval": 74, "Bondar": 92, "Tkach": 58}
+assert check(json_file, data_csv)
+assert data_csv == {}
